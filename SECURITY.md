@@ -1,0 +1,6 @@
+# Veiligheidsnotities
+
+- Start lokaal op `127.0.0.1`. De meegeleverde Worker-configuratie schakelt openbare Workers.dev- en previewadressen uit en bevat geen productieaccount, API-sleutel of verwijzing naar een bestaande schaaksite.
+- De client gebruikt alleen dezelfde host voor kamer-API en WebSocket. De lokale Worker accepteert loopback. Een installatiebeheerder die zelf een openbare Worker inricht, moet `PUBLIC_ORIGIN` expliciet instellen op de exacte HTTPS-origin, zonder pad of trailing slash, en een eigen opslag en limietnamespace gebruiken. Ongeconfigureerde externe origins krijgen geen kamertoegang. Deel nooit opslag, sleutels of domeinen met een andere site.
+- Kamers behouden afgebakende sessiecookies, servercontrole van zetten, limieten op berichten en verzoeken, en opruiming zodra kamers verlopen. De serviceworker bewaart geen API-antwoorden of WebSocket-verkeer.
+- Dit is een bronpakket voor lokale ontwikkeling. Test voor eigen openbare inzet TLS, configuratie, limieten, mogelijkheden voor misbruikmelding en privacyverklaring van jouw installatie. Deel bij een veiligheidsmelding geen misbruikdetails in een openbaar issue; neem privé contact op met de beheerder die de installatie aanbiedt.

@@ -1,0 +1,18 @@
+.at-shell{min-height:100dvh;color:var(--text);background:var(--bg);font-family:Arial,sans-serif}
+.at-top{display:flex;justify-content:space-between;align-items:center;padding:clamp(16px,4vw,36px);border-bottom:1px solid var(--divider);gap:10px}
+.at-back{display:inline-flex;align-items:center;gap:8px;cursor:pointer;color:var(--text);padding:10px 12px;border:1px solid var(--divider);border-radius:8px;background:var(--surface)}
+.at-local,.at-index{font-size:.77rem;letter-spacing:.07em;color:var(--text-muted)}
+.at-wrap{width:min(1080px,100%);margin:0 auto;padding:clamp(18px,7vw,72px) clamp(18px,4vw,38px)}
+.at-lead p{margin:0 0 8px;color:var(--accent-ink);font-weight:700}
+.at-lead h1{font-size:clamp(54px,10vw,112px);letter-spacing:-.08em;line-height:.92;margin:0;font-weight:780}
+.at-lead h2{color:var(--text-muted);font-size:clamp(16px,3vw,23px);font-weight:400;margin:16px 0 clamp(22px,6vw,48px)}
+.at-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.at-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--divider);border-radius:12px;padding:22px;gap:14px;color:var(--text);background:var(--surface);cursor:pointer;min-height:216px}
+.at-card:disabled{opacity:.55;cursor:not-allowed}
+.at-card>svg{color:var(--at-color,var(--accent-ink));margin-top:5px}
+.at-tactics{--at-color:#358976}.at-film{--at-color:#665ab1}.at-club{--at-color:#a77636}
+.at-name{display:flex;gap:10px;justify-content:space-between;align-items:center;font-size:clamp(18px,2.4vw,24px);font-weight:760;width:100%;margin-top:4px}
+.at-description{color:var(--text-muted);font-size:.95rem;line-height:1.55}
+.at-fallback{display:grid;place-content:center;justify-items:center;gap:12px;padding:24px}
+@media (max-width:730px){.at-grid{grid-template-columns:1fr}.at-card{min-height:auto}.at-card>svg{margin-top:0}.at-top{flex-wrap:wrap}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.at-card{transition:transform 150ms ease,border-color 150ms ease}.at-card:not(:disabled):hover{transform:translateY(-3px);border-color:var(--accent-border)}}
